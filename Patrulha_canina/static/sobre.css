@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f8f6;
+    color: #2c3531;
+    line-height: 1.6;
+}
+
+header {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e6e4df;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2f5d50;
+}
+
+.logo-nav {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #2f5d50;
+    font-weight: 600;
+}
+
+.sobre-container {
+    max-width: 640px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.logo-grande {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: #2f5d50;
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+.texto-sobre {
+    background-color: #ffffff;
+    border: 1px solid #eceae4;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.texto-sobre p {
+    color: #5c6460;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.texto-sobre p:last-child {
+    margin-bottom: 0;
+}
+
+.botao-voltar {
+    display: inline-block;
+    text-decoration: none;
+    color: #2f5d50;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.botao-voltar:hover {
+    text-decoration: underline;
+}

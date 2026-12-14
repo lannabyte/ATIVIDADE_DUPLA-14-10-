@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f8f6;
+    color: #2c3531;
+    line-height: 1.6;
+}
+
+header {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e6e4df;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2f5d50;
+}
+
+.logo-nav {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #2f5d50;
+    font-weight: 600;
+}
+
+main {
+    max-width: 760px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.cabecalho-pagina {
+    margin-bottom: 28px;
+}
+
+.cabecalho-pagina h1 {
+    font-size: 32px;
+    color: #1f2937;
+    margin-bottom: 8px;
+}
+
+.cabecalho-pagina p {
+    color: #5c6460;
+    font-size: 16px;
+}
+
+.banner-parceiros {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 28px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.grid-parceiros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.card-parceiro {
+    background-color: #ffffff;
+    border: 1px solid #eceae4;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.card-parceiro h3 {
+    font-size: 17px;
+    color: #2f5d50;
+    margin-bottom: 6px;
+}
+
+.card-parceiro p {
+    font-size: 14px;
+    color: #5c6460;
+}
